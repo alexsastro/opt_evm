@@ -1,2 +1,8 @@
+# C/C++
 *.o
-tsp
+*.exe
+build/
+*.d
+*.log
+*.swp
+.DS_Store
